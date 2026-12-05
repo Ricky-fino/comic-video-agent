@@ -1,0 +1,9 @@
+{
+  "name": "comic-video-agent",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Portable Canvas renderer and Chinese comic-video workflow",
+  "engines": {"node": ">=22"},
+  "dependencies": {"@napi-rs/canvas": "0.1.100"},
+  "scripts": {"doctor": "node scripts/check-canvas.mjs"}
+}

@@ -1,0 +1,39 @@
+name: Portable video smoke test
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: FFmpeg on Linux
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: FFmpeg on macOS
+        if: runner.os == 'macOS'
+        run: command -v ffmpeg || brew install ffmpeg
+      - name: FFmpeg on Windows
+        if: runner.os == 'Windows'
+        run: choco install ffmpeg -y --no-progress
+      - name: Install into clean checkout
+        run: python scripts/setup.py
+      - name: Workflow checks
+        run: python -m unittest discover -s tests -v
+      - name: Captioned segment
+        run: python scripts/render.py final --start 17.8 --duration 2 --output outputs/captioned.mp4
+      - name: Clean segment
+        run: python scripts/render.py draft --start 74.1 --duration 2 --clean --output outputs/clean.mp4

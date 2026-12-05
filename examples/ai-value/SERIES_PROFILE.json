@@ -1,0 +1,51 @@
+{
+  "series": "retro-office-comic",
+  "scope": "同系列 AI 职场吐槽漫画视频；用户的新要求可覆盖本配置",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "palette": {
+    "paper": "#fff0d4",
+    "ink": "#241e18",
+    "red": "#c83c2e",
+    "blue": "#2d749b",
+    "mustard": "#ddb345"
+  },
+  "fonts": {
+    "title": "fonts/NotoSansSC-Bold.otf",
+    "text": "fonts/NotoSansSC-Regular.otf"
+  },
+  "captions": {
+    "layer": "independent",
+    "center_x": 540,
+    "text_center_y": 1569,
+    "box_top": 1520,
+    "box_height": 98,
+    "max_box_width": 956,
+    "font_px": 47,
+    "long_line_font_px": 43,
+    "corner_radius": 22
+  },
+  "art": {
+    "style": "旧纸、手绘墨线、清晰网点、有限配色",
+    "generated_text": false,
+    "texture_moves_with_object": true,
+    "asset_catalog": "assets/catalog.json"
+  },
+  "audio": {
+    "source": "每条视频指定的录音",
+    "preserve_words_and_speed": true,
+    "added_music_default": "none",
+    "effects": "适量纸张、机械等与动作同步的短音效"
+  },
+  "reuse": {
+    "characters": true,
+    "props": true,
+    "motion_components": true,
+    "episode_script": false,
+    "episode_timeline": false
+  },
+  "implementation_status": "本案例可独立复现；新片需要修改脚本、录音、分镜和时间轴，尚非全自动参数化引擎。"
+}

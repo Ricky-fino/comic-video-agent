@@ -2,7 +2,28 @@
 
 AI 漫画视频制作项目，基于 [Cinecode](https://github.com/sarpstar/cinecode) 扩展中文制作流程与复古职场漫画模板。
 
-**当前已发布：成片截图、带原声的视频片段与动画预览。Skill 安装包、可复现工程和教程正在整理。**
+**现已提供：完整 Cinecode 副本、中文漫画制作 Skill、可运行案例、素材与原声，以及安装和制作教程。**
+
+| 从这里开始 | 内容 |
+| --- | --- |
+| [新电脑安装](docs/installation.md) | 环境、依赖、Skill 安装与故障处理 |
+| [复现这个案例](docs/reproduce-case.md) | 关键帧、草片、高清、无字幕版、局部片段 |
+| [制作新视频](docs/new-video.md) | 从确认脚本、录音到新分镜与输出 |
+| [验证记录](docs/validation.md) | 已执行测试及平台范围 |
+| [来源与授权](THIRD_PARTY_NOTICES.md) | Cinecode、字体、素材和运行依赖 |
+
+## 快速开始
+
+安装 Node.js 22+、Python 3.9+ 和 FFmpeg 后，在本仓库目录执行：
+
+```sh
+python3 scripts/setup.py
+python3 scripts/render.py final --start 17.8 --duration 4
+```
+
+输出：`examples/ai-value/out/final.mp4`。去掉时间参数即可渲染完整 79.1 秒案例。内置案例不需要 API key；新图片和新配音使用自己的工具。完整工程已包含在仓库中，Download ZIP 或 clone 后均可使用。
+
+本案例可直接复现；新视频仍需让 AI 按新脚本修改分镜与时间轴。默认复现版使用随包提供的 Noto Sans SC，下面展示的是原成片，字形略有不同。
 
 ## 案例：AI 到底创造了什么价值？
 

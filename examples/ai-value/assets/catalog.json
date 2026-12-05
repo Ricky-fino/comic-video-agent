@@ -1,0 +1,485 @@
+{
+  "schema_version": 1,
+  "coordinates": "Pixels relative to the source atlas; head masks and pivots relative to the cropped sprite. Masks are existing puppet articulation bounds, not validated face collision boxes.",
+  "backgrounds": [
+    {
+      "id": "office",
+      "file": "assets/demo/office.png"
+    }
+  ],
+  "sprites": [
+    {
+      "id": "seated",
+      "category": "people",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        151,
+        29,
+        256,
+        456
+      ],
+      "head_mask_px": [
+        0,
+        0,
+        196,
+        171
+      ],
+      "neck_pivot_px": [
+        126,
+        164
+      ]
+    },
+    {
+      "id": "boss",
+      "category": "people",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        583,
+        38,
+        390,
+        449
+      ],
+      "head_mask_px": [
+        47,
+        0,
+        195,
+        180
+      ],
+      "neck_pivot_px": [
+        162,
+        164
+      ]
+    },
+    {
+      "id": "robot",
+      "category": "robots",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        1112,
+        35,
+        294,
+        441
+      ],
+      "head_mask_px": [
+        79,
+        0,
+        215,
+        216
+      ],
+      "neck_pivot_px": [
+        169,
+        203
+      ]
+    },
+    {
+      "id": "shrug",
+      "category": "people",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        101,
+        526,
+        337,
+        470
+      ],
+      "head_mask_px": [
+        71,
+        0,
+        175,
+        155
+      ],
+      "neck_pivot_px": [
+        155,
+        148
+      ]
+    },
+    {
+      "id": "push",
+      "category": "robots",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        574,
+        555,
+        359,
+        424
+      ],
+      "head_mask_px": [
+        47,
+        0,
+        243,
+        233
+      ],
+      "neck_pivot_px": [
+        168,
+        220
+      ]
+    },
+    {
+      "id": "catcher",
+      "category": "people",
+      "file": "assets/demo/cast.png",
+      "crop_px": [
+        1139,
+        532,
+        300,
+        464
+      ],
+      "head_mask_px": [
+        28,
+        0,
+        176,
+        161
+      ],
+      "neck_pivot_px": [
+        127,
+        154
+      ]
+    },
+    {
+      "id": "printer",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        26,
+        117,
+        449,
+        338
+      ]
+    },
+    {
+      "id": "press",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        534,
+        117,
+        493,
+        332
+      ]
+    },
+    {
+      "id": "desk",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        1021,
+        130,
+        482,
+        334
+      ]
+    },
+    {
+      "id": "stack",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        52,
+        573,
+        422,
+        386
+      ]
+    },
+    {
+      "id": "wheel",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        570,
+        559,
+        385,
+        367
+      ]
+    },
+    {
+      "id": "note",
+      "category": "props",
+      "file": "assets/demo/props.png",
+      "crop_px": [
+        1163,
+        552,
+        205,
+        191
+      ]
+    },
+    {
+      "id": "proud",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        107,
+        39,
+        354,
+        353
+      ]
+    },
+    {
+      "id": "panic",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        585,
+        40,
+        355,
+        353
+      ]
+    },
+    {
+      "id": "reading",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        1069,
+        63,
+        342,
+        340
+      ]
+    },
+    {
+      "id": "angry",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        109,
+        544,
+        364,
+        351
+      ]
+    },
+    {
+      "id": "surprise",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        590,
+        540,
+        335,
+        354
+      ]
+    },
+    {
+      "id": "deadpan",
+      "category": "expressions",
+      "file": "assets/demo/heads.png",
+      "crop_px": [
+        1075,
+        538,
+        335,
+        356
+      ]
+    },
+    {
+      "id": "robotBody",
+      "category": "robots",
+      "file": "assets/demo/rig.png",
+      "crop_px": [
+        184,
+        17,
+        386,
+        677
+      ]
+    },
+    {
+      "id": "upperArm",
+      "category": "robots",
+      "file": "assets/demo/rig.png",
+      "crop_px": [
+        886,
+        297,
+        396,
+        141
+      ]
+    },
+    {
+      "id": "foreArm",
+      "category": "robots",
+      "file": "assets/demo/rig.png",
+      "crop_px": [
+        1562,
+        271,
+        467,
+        197
+      ]
+    },
+    {
+      "id": "hr",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        88,
+        25,
+        326,
+        475
+      ],
+      "head_mask_px": [
+        76,
+        0,
+        247,
+        198
+      ],
+      "neck_pivot_px": [
+        196,
+        189
+      ]
+    },
+    {
+      "id": "hrTired",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        629,
+        34,
+        270,
+        466
+      ],
+      "head_mask_px": [
+        43,
+        0,
+        227,
+        201
+      ],
+      "neck_pivot_px": [
+        155,
+        193
+      ]
+    },
+    {
+      "id": "seller",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        1088,
+        15,
+        385,
+        485
+      ],
+      "head_mask_px": [
+        81,
+        0,
+        233,
+        179
+      ],
+      "neck_pivot_px": [
+        200,
+        174
+      ]
+    },
+    {
+      "id": "hop",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        125,
+        528,
+        315,
+        483
+      ]
+    },
+    {
+      "id": "loaded",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        654,
+        525,
+        220,
+        484
+      ],
+      "head_mask_px": [
+        24,
+        0,
+        188,
+        175
+      ],
+      "neck_pivot_px": [
+        113,
+        168
+      ]
+    },
+    {
+      "id": "counting",
+      "category": "people",
+      "file": "assets/demo/full-cast.png",
+      "crop_px": [
+        1148,
+        523,
+        264,
+        490
+      ],
+      "head_mask_px": [
+        32,
+        0,
+        208,
+        183
+      ],
+      "neck_pivot_px": [
+        148,
+        178
+      ]
+    },
+    {
+      "id": "laptop",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        57,
+        66,
+        465,
+        429
+      ]
+    },
+    {
+      "id": "sieve",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        529,
+        152,
+        502,
+        268
+      ]
+    },
+    {
+      "id": "till",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        1055,
+        45,
+        435,
+        459
+      ]
+    },
+    {
+      "id": "gpu",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        40,
+        650,
+        459,
+        309
+      ]
+    },
+    {
+      "id": "tank",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        588,
+        510,
+        384,
+        478
+      ]
+    },
+    {
+      "id": "bin",
+      "category": "props",
+      "file": "assets/demo/full-props.png",
+      "crop_px": [
+        1106,
+        572,
+        329,
+        405
+      ]
+    }
+  ]
+}

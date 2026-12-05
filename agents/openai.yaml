@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文漫画视频制作"
+  short_description: "把确认后的中文口播和录音制作成复古漫画动画，支持案例复现、局部修改和高清输出"
+  default_prompt: "请用 $comic-video-agent 复现内置漫画视频案例，并检查安装环境和输出结果。"

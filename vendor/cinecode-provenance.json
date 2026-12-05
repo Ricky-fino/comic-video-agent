@@ -1,0 +1,848 @@
+{
+  "source": "https://github.com/sarpstar/cinecode",
+  "snapshot_date": "2026-12-05",
+  "matched_core_commit": "c8a3e7552699360a2b0142c9620882af2069eedb",
+  "note": "Installed snapshot used for the original video. All core files match this upstream commit; README translations differ and are preserved as installed.",
+  "files": [
+    {
+      "path": "README.en.md",
+      "sha": "db253f108c7cf79484815e29d7f002e6e16a40f6",
+      "size": 41166
+    },
+    {
+      "path": "LICENSE",
+      "sha": "a83c0fb81d768b6cc066891de01e5fc79159cd3d",
+      "size": 1082
+    },
+    {
+      "path": "README.md",
+      "sha": "79170ad1923ec819fc159369fc6153ad7ed4ee9f",
+      "size": 44181
+    },
+    {
+      "path": "README.ja.md",
+      "sha": "dcbe6d411fc017cc7887ed78a88b429da3d959f9",
+      "size": 59427
+    },
+    {
+      "path": ".gitignore",
+      "sha": "dc4be3360eab3b9e78c7720bc3c1c0f9c758cc38",
+      "size": 276
+    },
+    {
+      "path": "SKILL.md",
+      "sha": "91093176a55205627484c443827fc46a2dd62089",
+      "size": 32786
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha": "51686b0e2e39de32aa514117b5d4c2adfc193fc7",
+      "size": 43421
+    },
+    {
+      "path": "AGENTS.md",
+      "sha": "58f0265f03b4668f3290c8068b72de6c40098ce8",
+      "size": 1004
+    },
+    {
+      "path": "references/purpose-ad.md",
+      "sha": "c7761e1fb0409bb8cec1165d35c20220eb4f3766",
+      "size": 13259
+    },
+    {
+      "path": "references/reference-video.md",
+      "sha": "f61af20ab1afe496857738a2b175b070d17c0690",
+      "size": 3384
+    },
+    {
+      "path": "references/quick-mode.md",
+      "sha": "39cbf1db64af6b2d1b93def2b615d7ca66a56ea7",
+      "size": 56856
+    },
+    {
+      "path": "references/engine.md",
+      "sha": "4c4417c4aacc6be7a68090d35f2252809bb04fac",
+      "size": 11012
+    },
+    {
+      "path": "references/motion.md",
+      "sha": "33cac79c9825a6c37326a689a903506b19f547de",
+      "size": 10985
+    },
+    {
+      "path": "references/film-mode.md",
+      "sha": "1d640c9f47df81e9cb4026af163c64001eaa838f",
+      "size": 30411
+    },
+    {
+      "path": "references/finish.md",
+      "sha": "f2a385849f3933562e7bd13e69cd81ad5ad2f92b",
+      "size": 4539
+    },
+    {
+      "path": "references/footage-edit.md",
+      "sha": "5f35bcd3e83c02cb0d51c9689337968fd76046df",
+      "size": 5799
+    },
+    {
+      "path": "references/music-video.md",
+      "sha": "74afba27a992a0e8deea571fd86d4e8989511c58",
+      "size": 4867
+    },
+    {
+      "path": "references/characters.md",
+      "sha": "ce9e6c2984d15f471c52702f7596f6305ab569ea",
+      "size": 3186
+    },
+    {
+      "path": "references/context-protocol.md",
+      "sha": "3000b6935a7ed80eba8369200618411dadc4301e",
+      "size": 12156
+    },
+    {
+      "path": "references/craft.md",
+      "sha": "2950099d27b2542c9503459a0a9599a2dd99f4bf",
+      "size": 13908
+    },
+    {
+      "path": "references/type-library.json",
+      "sha": "2da28e08022afff11094f13ff6af21ee00d51cd8",
+      "size": 172857
+    },
+    {
+      "path": "references/writing.md",
+      "sha": "903493be38146ff574bd2e38cc0ce791f3f5bb66",
+      "size": 24137
+    },
+    {
+      "path": "references/writer-prompt.md",
+      "sha": "c7bfef1b79f25ddc9da8a23679473788a17c144f",
+      "size": 3364
+    },
+    {
+      "path": "references/jury.md",
+      "sha": "7ee455a84e71f709e2349262de22ed88da52817f",
+      "size": 1818
+    },
+    {
+      "path": "references/purpose-cinematic.md",
+      "sha": "930b323cfdbe2863ac6ebc3ae2402336d86ce2e4",
+      "size": 8633
+    },
+    {
+      "path": "references/sound.md",
+      "sha": "59a622113576890ccb34b47fab0f2b11a03e50ed",
+      "size": 31380
+    },
+    {
+      "path": "references/assets-and-licences.md",
+      "sha": "170191c6eaa61215c066000df284915120080098",
+      "size": 8173
+    },
+    {
+      "path": "references/motion-design.md",
+      "sha": "dc30aafb489baeb8a538d51be43a9d8f0dccc629",
+      "size": 3575
+    },
+    {
+      "path": "references/typography.md",
+      "sha": "51136f7acf6356c999fa36aee4814dd05db3e727",
+      "size": 23562
+    },
+    {
+      "path": "references/camera-moves.md",
+      "sha": "72e135d47b7042324ea5fbb95020b9f1bce418b6",
+      "size": 12217
+    },
+    {
+      "path": "references/looks.md",
+      "sha": "2167e5475b6348d990ce1bab1bd019cc74e6349a",
+      "size": 31981
+    },
+    {
+      "path": "references/steering.md",
+      "sha": "8ee4a67bc0f340de9722367cd24d05d43970b456",
+      "size": 1545
+    },
+    {
+      "path": "tests/test_capture.py",
+      "sha": "bed2f9ff08d48c456678c8e7285aa38fac4f8d24",
+      "size": 16448
+    },
+    {
+      "path": "tests/test_context.py",
+      "sha": "eab3cf8b4545b12b859201847cc68930c2a13c9f",
+      "size": 266065
+    },
+    {
+      "path": "tests/test_tools.py",
+      "sha": "0760823b863d84ecf1d4b66343c5ff999a04a4b9",
+      "size": 23237
+    },
+    {
+      "path": "docs/type-library.md",
+      "sha": "c76da9d2a9ddcff81d1a5c3b94e2647f26be6704",
+      "size": 49994
+    },
+    {
+      "path": "docs/media/lockup.png",
+      "sha": "400d5a57ece0d93637a5601edc5492e792182ae7",
+      "size": 16116
+    },
+    {
+      "path": "docs/media/reel.gif",
+      "sha": "a95787b5a615309b0cd3f503e4d3f18a3e523bea",
+      "size": 11686272
+    },
+    {
+      "path": "docs/media/stills/gokyuzu.jpg",
+      "sha": "6f84953670b0907a9271e01f860c224e8d88c1ff",
+      "size": 44475
+    },
+    {
+      "path": "docs/media/stills/koltuk.jpg",
+      "sha": "eed8fdcd817cb935fe12ec5d58d883b7f9f386de",
+      "size": 58490
+    },
+    {
+      "path": "docs/media/stills/fener.jpg",
+      "sha": "c43931273860fd3033c9dd82c6d5f2a3f172dc37",
+      "size": 25080
+    },
+    {
+      "path": "docs/media/stills/kopek.jpg",
+      "sha": "873047fdb49d09777aa3461fe9046f5212b45378",
+      "size": 56673
+    },
+    {
+      "path": "docs/media/stills/cinecode.jpg",
+      "sha": "964116751930f3e2d1df4d8cb0a8c79fd71f2305",
+      "size": 200999
+    },
+    {
+      "path": "docs/media/stills/motor.jpg",
+      "sha": "69ef0bf99ce279903106c44e01b6fbfbbab98eea",
+      "size": 131124
+    },
+    {
+      "path": "docs/media/stills/tren.jpg",
+      "sha": "71ebbd69ed47661fa4cc814306210ede9b560314",
+      "size": 126931
+    },
+    {
+      "path": "docs/media/stills/titanik.jpg",
+      "sha": "47fae9afa366a0681d926a425a39491cfb3037ea",
+      "size": 69822
+    },
+    {
+      "path": "docs/media/stills/ilktik.jpg",
+      "sha": "29ef4b947c3f1dc09066f5889221fd8e91295bff",
+      "size": 75688
+    },
+    {
+      "path": "docs/media/stills/atlama.jpg",
+      "sha": "91a437026cbf58aa3e7c721c6aabf4106c838b81",
+      "size": 179875
+    },
+    {
+      "path": "docs/media/stills/firin.jpg",
+      "sha": "c76e92637c89a016f0736a93aa9e5532cadf7ce5",
+      "size": 54300
+    },
+    {
+      "path": "docs/media/stills/kibrit.jpg",
+      "sha": "d95829d9b6e5f2d49e1ff0a1eb23d3ff8f32a084",
+      "size": 171962
+    },
+    {
+      "path": "styles/spy-titles.md",
+      "sha": "efb09611ab6d2943211235b29975547c5c1f4d43",
+      "size": 11623
+    },
+    {
+      "path": "styles/ascii-crt.md",
+      "sha": "0e0d73bda3f6da3df845d27ddb6365d9edbd7f31",
+      "size": 12412
+    },
+    {
+      "path": "styles/vox-explainer.md",
+      "sha": "b608cbb031632363d3906eccf3b2d9eab068407e",
+      "size": 7201
+    },
+    {
+      "path": "styles/halftone-dossier.md",
+      "sha": "c61cd08ca08a3863f3aa4e95fa088b5ff2d0b67e",
+      "size": 12614
+    },
+    {
+      "path": "styles/variety-captions.md",
+      "sha": "c6e42dc28babbe793a4ed67051a79b1e2bf9fbd7",
+      "size": 3728
+    },
+    {
+      "path": "styles/impasto.md",
+      "sha": "14ba98e7dfa16967197b23afe6722995f89f73e1",
+      "size": 12116
+    },
+    {
+      "path": "styles/midcentury-toon.md",
+      "sha": "be7cdfbf2d7448762bdadfc8883d4562c19b061f",
+      "size": 12842
+    },
+    {
+      "path": "styles/sticker-explainer.md",
+      "sha": "61832d9561db0d261890c191974390759dcf212d",
+      "size": 3358
+    },
+    {
+      "path": "styles/living-screencast.md",
+      "sha": "a521033cfc3342e2b78661773cb13316b51cdfe2",
+      "size": 11724
+    },
+    {
+      "path": "styles/paper-lantern.md",
+      "sha": "9160908d86d826d3a67a15d73349f1588f2a0a1d",
+      "size": 12338
+    },
+    {
+      "path": "styles/papercut-red.md",
+      "sha": "b54779afa3abbbace8113dbe8e13d81d59b4e176",
+      "size": 12544
+    },
+    {
+      "path": "styles/data-physical.md",
+      "sha": "9b6ba174f9e67652cb3b9d5b84c413d1280a2aa8",
+      "size": 13584
+    },
+    {
+      "path": "styles/risograph.md",
+      "sha": "162033051e4dca1303208c43526aa1771131b747",
+      "size": 12135
+    },
+    {
+      "path": "styles/dataviz.md",
+      "sha": "b4cbe05e68d0b31518c0e3a073f5757bf4250a3f",
+      "size": 11621
+    },
+    {
+      "path": "styles/dark-keynote.md",
+      "sha": "7f506ea56e4020c826395e17dfe2170854a96cfd",
+      "size": 12380
+    },
+    {
+      "path": "styles/aliases.json",
+      "sha": "afdb1cbe045d48cea55f76d6020cc3583528d024",
+      "size": 7105
+    },
+    {
+      "path": "styles/white-model.md",
+      "sha": "16f6b90c589fa309e4a360f8eaaeded2e3999196",
+      "size": 13688
+    },
+    {
+      "path": "styles/one-line.md",
+      "sha": "1058a642951d087e8cb1cbd420739a91139f82b0",
+      "size": 11580
+    },
+    {
+      "path": "styles/rubber-hose.md",
+      "sha": "eb2bc95700cd0d6d1fc2d4d44fd624a256703418",
+      "size": 13005
+    },
+    {
+      "path": "styles/backrooms.md",
+      "sha": "b5d32cdc9b9fdca630ac4e401016770f0e4e29e8",
+      "size": 12755
+    },
+    {
+      "path": "styles/line-boil.md",
+      "sha": "34150cdbf468071c64904afcc6878a05175f2e48",
+      "size": 4222
+    },
+    {
+      "path": "styles/swiss-motion.md",
+      "sha": "d98c28e5bd0c3ce61fd113bb77dde9761174a83d",
+      "size": 10912
+    },
+    {
+      "path": "styles/watercolor.md",
+      "sha": "b2e227ff404720474436d5b0d215324253a2f23f",
+      "size": 11311
+    },
+    {
+      "path": "styles/shadow-puppet.md",
+      "sha": "2d6fcd15eba0308b870c70d4cf4c34b14b675627",
+      "size": 12896
+    },
+    {
+      "path": "styles/brick-toy.md",
+      "sha": "4076c32b24028fe7476ec5582feeef55232016a1",
+      "size": 12656
+    },
+    {
+      "path": "styles/stained-glass.md",
+      "sha": "97d6143a6e7505fc55685f32e1cb3813a25e7569",
+      "size": 12033
+    },
+    {
+      "path": "styles/ukiyoe.md",
+      "sha": "fc31b7feaa5a291ac812d672a2aed17085059120",
+      "size": 12763
+    },
+    {
+      "path": "styles/ink-wash.md",
+      "sha": "42ed6c51ba611b3e425df4e6c93504ee78daf12b",
+      "size": 11381
+    },
+    {
+      "path": "styles/hologram-hud.md",
+      "sha": "0159fee61efc0f6fb9c811dca900cdd3efc27c39",
+      "size": 12049
+    },
+    {
+      "path": "styles/crayon-book.md",
+      "sha": "a66200f3cc6e9355507edef81a81eb8cb99e25c9",
+      "size": 11553
+    },
+    {
+      "path": "styles/lowpoly-island.md",
+      "sha": "e81d0e86989c26923432a536b37ac24fbeafe447",
+      "size": 12412
+    },
+    {
+      "path": "styles/LICENSE-lemo-opuscar",
+      "sha": "5ba3cce5467fd31494d7e117662de08f477e372a",
+      "size": 1064
+    },
+    {
+      "path": "styles/shape-morph.md",
+      "sha": "e7e7a7811f9eaf138b2c1b66d5db7f563c0686f8",
+      "size": 3397
+    },
+    {
+      "path": "styles/whiteboard.md",
+      "sha": "4439f1be18d2c89b920dc63c0f14dbbc1cab4923",
+      "size": 11860
+    },
+    {
+      "path": "styles/engraving.md",
+      "sha": "47dc532c3e5378668c383ccf6eee3616679f35a1",
+      "size": 12443
+    },
+    {
+      "path": "styles/urban-sketch.md",
+      "sha": "728f734ce7caf2217f73e9e1f4096a6893af3d6e",
+      "size": 11982
+    },
+    {
+      "path": "styles/paper-popup.md",
+      "sha": "da3e636a65e00be157d19502053ab46f7d9bbab8",
+      "size": 12202
+    },
+    {
+      "path": "styles/archive-lighttable.md",
+      "sha": "bb11c6276eb862b08651b88549ef94549b2bd9ed",
+      "size": 13452
+    },
+    {
+      "path": "styles/liquid-motion.md",
+      "sha": "52eada20aad3f77da9cac510a13ba6d0126450db",
+      "size": 3853
+    },
+    {
+      "path": "styles/glass-product.md",
+      "sha": "407e31faf7f19a24632f8f59f74bbb6f4cbb2064",
+      "size": 12308
+    },
+    {
+      "path": "styles/woodcut.md",
+      "sha": "d2472c569ab93a520c26bb5cf70d6993d4eef1e3",
+      "size": 12377
+    },
+    {
+      "path": "styles/cel-anime-80s.md",
+      "sha": "492e4fa547404f2f37604eb8dffd226d139bc474",
+      "size": 12742
+    },
+    {
+      "path": "styles/game-show.md",
+      "sha": "c2c2b13dc075cb631071a71f0075ffe707d6eb41",
+      "size": 12679
+    },
+    {
+      "path": "styles/hd-2d.md",
+      "sha": "d4ca41c60231e03a6424d9a0cd5512049c14b0fc",
+      "size": 12275
+    },
+    {
+      "path": "styles/microscope.md",
+      "sha": "7967d648695e2cc5b6858ebc4cd1ad9bdd24e4b8",
+      "size": 13259
+    },
+    {
+      "path": "styles/microgame.md",
+      "sha": "ee82d3c56c4d2cf2b35a6d4bc19e239450c377ab",
+      "size": 12766
+    },
+    {
+      "path": "styles/satellite-briefing.md",
+      "sha": "0dfdbc0bb8e940b12eb6e6ec2da81d246c1cd69a",
+      "size": 13288
+    },
+    {
+      "path": "styles/teardown.md",
+      "sha": "36096b14e9ee272a66778d60a16e2cee40fe6dd2",
+      "size": 13676
+    },
+    {
+      "path": "styles/art-deco.md",
+      "sha": "00d8e969500207326aab987188df971f3d6d066b",
+      "size": 12300
+    },
+    {
+      "path": "styles/pixel-rpg.md",
+      "sha": "d47e4bffdea556ae51a6c8f97cb3370b822b03fb",
+      "size": 11488
+    },
+    {
+      "path": "styles/scifi-toon.md",
+      "sha": "147e5d4eb9872a4fc590a5318455dacc19f9b751",
+      "size": 12861
+    },
+    {
+      "path": "styles/silent-film.md",
+      "sha": "d537cc6986a97cd60820d339ac28b05918b67711",
+      "size": 11799
+    },
+    {
+      "path": "styles/index.json",
+      "sha": "e59ea1497cd8690079cc8b96fa7d0b1a9a9ca17f",
+      "size": 40723
+    },
+    {
+      "path": "styles/briefing-board.md",
+      "sha": "5cf4cecbc34d3d8d7c40490f4a809abcff163c65",
+      "size": 13567
+    },
+    {
+      "path": "styles/iso-infographic.md",
+      "sha": "0469fccfd89884b5bbde4a0e61946ca5aaf15341",
+      "size": 12196
+    },
+    {
+      "path": "styles/tilt-shift.md",
+      "sha": "52e451a94e3a52cd6ca4a13f451a4e60497a2328",
+      "size": 12183
+    },
+    {
+      "path": "styles/pictogram-motion.md",
+      "sha": "3ca9a8dfb62de75dc4692a2a6d61d7fd668c0325",
+      "size": 12309
+    },
+    {
+      "path": "styles/blueprint.md",
+      "sha": "e24479d48b643b07dd33683ca5273c5bd0377224",
+      "size": 12533
+    },
+    {
+      "path": "styles/silkscreen-poster.md",
+      "sha": "463455b08650dbc5450977cb837eebdb8957ab32",
+      "size": 13233
+    },
+    {
+      "path": "styles/visual-proof.md",
+      "sha": "4f98eac97c60d7ef44b5c2e97c70ea1118b536ca",
+      "size": 4827
+    },
+    {
+      "path": "styles/lidar-survey.md",
+      "sha": "81df468cc1fbb4fdd4534b1bc954bc5b2ca94d57",
+      "size": 13262
+    },
+    {
+      "path": "starter/index.html",
+      "sha": "3003af74fa978d602cbdfb7004a00afed453b351",
+      "size": 12115
+    },
+    {
+      "path": "starter/looks.mjs",
+      "sha": "ca34efbf94e3529f5811f4976148d9a4c7542ccd",
+      "size": 17592
+    },
+    {
+      "path": "starter/camera.mjs",
+      "sha": "7c68d1cf885657736eb2dd788d5b281c56e6bdd9",
+      "size": 7173
+    },
+    {
+      "path": "starter/scene.html",
+      "sha": "221481b14b52e18478b04a0ae5c72f230d7695e0",
+      "size": 9580
+    },
+    {
+      "path": "starter/type.mjs",
+      "sha": "38caf4f35940ab249f921638087a5766a557415d",
+      "size": 17403
+    },
+    {
+      "path": "scripts/init_film.py",
+      "sha": "63e3d6f107eb4d38d0c6640f2ebb6abf9de5e8fc",
+      "size": 27124
+    },
+    {
+      "path": "scripts/sparks.json",
+      "sha": "71e2cadccadf044d7a6e17495b7dd1a70b669d27",
+      "size": 21854
+    },
+    {
+      "path": "scripts/words_check.py",
+      "sha": "3b5779ec87a8d6d9b370bcee93f5b72594972467",
+      "size": 10958
+    },
+    {
+      "path": "scripts/moves.py",
+      "sha": "056ec2fc94fb3191f7a613eb5a28c7f21c1ca808",
+      "size": 10785
+    },
+    {
+      "path": "scripts/lyrics_align.py",
+      "sha": "1bcba4deea31d8d6f70ea0e3de1cad8c107fa016",
+      "size": 7473
+    },
+    {
+      "path": "scripts/direction.py",
+      "sha": "ae87d85b3e969ab88b979c804ff7fe1970805862",
+      "size": 23798
+    },
+    {
+      "path": "scripts/sounds.py",
+      "sha": "b611d8bd1858493ab35cce75dfa2e9e1c04e9897",
+      "size": 12307
+    },
+    {
+      "path": "scripts/animatic.py",
+      "sha": "5c62f3a75d3b5f916c1806256bf60c7fa824ac84",
+      "size": 10760
+    },
+    {
+      "path": "scripts/type_deal.py",
+      "sha": "13a38115e0551d47853cbcfd3ed6c0128454ce8b",
+      "size": 23790
+    },
+    {
+      "path": "scripts/type_extract.py",
+      "sha": "e2b24d50faadc6c0ab1de7d14e9c92893b30a244",
+      "size": 13186
+    },
+    {
+      "path": "scripts/qc.py",
+      "sha": "3e763bb38d0f9d391c122738964e54330e49648d",
+      "size": 16238
+    },
+    {
+      "path": "scripts/validate_shots.py",
+      "sha": "9485d54c2a5502a23062cb7f51cca4bce9ddaf90",
+      "size": 15771
+    },
+    {
+      "path": "scripts/handoff.py",
+      "sha": "48a64ae8ec5eceeb2a6c6ed7db4e316cde9d101e",
+      "size": 4681
+    },
+    {
+      "path": "scripts/beat_grid.py",
+      "sha": "540af53ee409dbe5a0217bf634ea3f00b75edd48",
+      "size": 9757
+    },
+    {
+      "path": "scripts/ref_video.py",
+      "sha": "0f0419f1869f2115573703400f477e8e16fe9c69",
+      "size": 11034
+    },
+    {
+      "path": "scripts/type_refs.py",
+      "sha": "75f419b56f04235ba52fd4f5696a252e2f4fa5fe",
+      "size": 17604
+    },
+    {
+      "path": "scripts/capture.mjs",
+      "sha": "4be2d544eb2d9ba0526c0fd832ef65478732c7e6",
+      "size": 30122
+    },
+    {
+      "path": "scripts/tts.py",
+      "sha": "9023a450aa147596a0efe5933cd94c1e7b9ca058",
+      "size": 20775
+    },
+    {
+      "path": "scripts/brief.py",
+      "sha": "543295072045528cc91d6d0dfb873a4a23a75536",
+      "size": 14245
+    },
+    {
+      "path": "scripts/dice.py",
+      "sha": "e9c4ffc182e4b55cac5f2673aef2ea3163f41ecc",
+      "size": 14962
+    },
+    {
+      "path": "scripts/keys.py",
+      "sha": "306ae2937c174aac49b9973e946371346f9b1136",
+      "size": 6937
+    },
+    {
+      "path": "scripts/asset_search.py",
+      "sha": "7ddfd189a3d359906dc2d38c0d7577151340b04b",
+      "size": 56314
+    },
+    {
+      "path": "scripts/master_audio.py",
+      "sha": "fe8459e6e9242b483036a3843887e8b1b84f480c",
+      "size": 8218
+    },
+    {
+      "path": "scripts/scene_check.py",
+      "sha": "37fc632a7ce91ea74f8e99f4236444b13209d7b9",
+      "size": 18593
+    },
+    {
+      "path": "scripts/formats.py",
+      "sha": "1b7bb14747a6e951bb86c9ef16bfb84341667457",
+      "size": 10179
+    },
+    {
+      "path": "scripts/styles.py",
+      "sha": "716c7ffa3d74c15ae83c4899cf1a87e9cb065a4e",
+      "size": 24401
+    },
+    {
+      "path": "scripts/make.py",
+      "sha": "c98782d29b2a86dc888fbbfff2ea413bdb4c60b9",
+      "size": 106559
+    },
+    {
+      "path": "scripts/guard.py",
+      "sha": "deffb467f688115ff48f229cbf34710b043d9e78",
+      "size": 103011
+    },
+    {
+      "path": "scripts/captions.py",
+      "sha": "ea2ba7faf28b2142fc5aa0f4f92266e14eec5e4f",
+      "size": 6261
+    },
+    {
+      "path": "scripts/hook.cjs",
+      "sha": "56a6a58f7d3df57611be6bc096316ae99f87f1c5",
+      "size": 2894
+    },
+    {
+      "path": "scripts/deal.py",
+      "sha": "c4bd9030a7869b7f3376edb3deec41c8f3073677",
+      "size": 16730
+    },
+    {
+      "path": "scripts/footage_cut.py",
+      "sha": "7e37f28e85e89093f2d55b4509bf27f474e8b243",
+      "size": 13223
+    },
+    {
+      "path": "scripts/fonts.py",
+      "sha": "d0f594a24b25940486512aad4b1bc41b33095c8b",
+      "size": 17812
+    },
+    {
+      "path": "scripts/mix.py",
+      "sha": "2261e8a8e8291fab45e48f969398bd4f3526e9f8",
+      "size": 7223
+    },
+    {
+      "path": "scripts/voice_treat.py",
+      "sha": "859389316e68141e875cacc368001b32199d3c7a",
+      "size": 10801
+    },
+    {
+      "path": "scripts/usage.py",
+      "sha": "43c148bd3fc645b7c9a7f3acfbc2f4e93f42db57",
+      "size": 9247
+    },
+    {
+      "path": "scripts/samples.py",
+      "sha": "9f8c20a9147f43333b3bc7a1052a949d1a8123a2",
+      "size": 23836
+    },
+    {
+      "path": "scripts/snapshot.py",
+      "sha": "7e30940ac3062b18279e926af6e328d37e9c3eb7",
+      "size": 3122
+    },
+    {
+      "path": "scripts/seeds.json",
+      "sha": "e49075d85930cad8c3a4ec086885b047b989ed66",
+      "size": 168792
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha": "7c987a21e73c142cf970b9b935a3c89d055a54f6",
+      "size": 3351
+    },
+    {
+      "path": "templates/STATE.md",
+      "sha": "349f3b1350fdbaa9adc67499d1099ad1de605d91",
+      "size": 3316
+    },
+    {
+      "path": "templates/shots.example.json",
+      "sha": "36a3a3250c4479900d2cd7e9a67569709790295c",
+      "size": 5797
+    },
+    {
+      "path": "templates/LICENSES.csv",
+      "sha": "a09e594cef1d38ebdcd11955f4e67f1d008af0c3",
+      "size": 682
+    },
+    {
+      "path": "templates/SCRIPT.md",
+      "sha": "8b51e27952f735e30b30ce304937034c21cd6eb3",
+      "size": 2137
+    },
+    {
+      "path": "templates/INTERVIEW.md",
+      "sha": "6a51795cc3c517cf411244d73524bd762f90fd5c",
+      "size": 11977
+    },
+    {
+      "path": "templates/ROADMAP.md",
+      "sha": "0d845367322c90d02b298506076f21ff1a8345a3",
+      "size": 5338
+    },
+    {
+      "path": "templates/type-specimen.html",
+      "sha": "33dcacbbeca2846c68c17d1aeb94fe52e6778e8e",
+      "size": 11528
+    },
+    {
+      "path": "templates/HANDOFF.md",
+      "sha": "5cbcd3705e90e679404411c9cda39b39625e0ee2",
+      "size": 2909
+    },
+    {
+      "path": "templates/quick/REVIEWER.md",
+      "sha": "4194c82381ecb74ea6e4c41aaa2651eee202d2d0",
+      "size": 3705
+    },
+    {
+      "path": "templates/quick/film.html",
+      "sha": "4a2117e0c70f8cddd794b0a040339d563836b271",
+      "size": 116794
+    },
+    {
+      "path": "templates/quick/HELPERS.md",
+      "sha": "7de2d9502e7014e036c7b80c516fb6b16009a095",
+      "size": 16878
+    },
+    {
+      "path": "templates/quick/STATE.md",
+      "sha": "de72021c8264b1ef976c45d7fb0f1d32710f362c",
+      "size": 3804
+    }
+  ]
+}

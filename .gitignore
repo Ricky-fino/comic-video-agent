@@ -1,0 +1,17 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+!*.example
+outputs/
+projects/
+examples/ai-value/out/
+examples/ai-value/review/
+examples/ai-value/full.html
+examples/ai-value/full-clean.html
+examples/ai-value/audio/film.wav
+examples/ai-value/audio/mix.json
+examples/ai-value/audio/mix-full.json
+*.log
