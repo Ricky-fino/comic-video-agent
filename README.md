@@ -12,9 +12,9 @@ AI 漫画视频制作项目，基于 [Cinecode](https://github.com/sarpstar/cine
 
 ## 动画预览
 
-<a href="media/clips/01-ppt-expansion-and-summary.mp4"><img src="media/ppt-preview.gif" width="300" alt="AI 将三句话扩写成三十页 PPT，纸塔随机器动作增长"></a>
+<img src="media/ppt-preview.gif" width="300" alt="AI 将三句话扩写成三十页 PPT，纸塔随机器动作增长">
 
-[观看带原声的完整片段](media/clips/01-ppt-expansion-and-summary.mp4)
+[观看带原声的视频片段](#代表性视频片段)
 
 ## 成片截图
 
@@ -28,13 +28,31 @@ AI 漫画视频制作项目，基于 [Cinecode](https://github.com/sarpstar/cine
 
 ## 代表性视频片段
 
-点击标题打开 MP4；片段保留原片配音、音效和字幕，预览尺寸为 720 × 1280。
+可在下方播放器中观看。片段保留原片配音、音效和字幕，预览尺寸为 720 × 1280；播放器默认静音，点击音量按钮可开启声音。
 
-| 片段 | 原片时间 | 展示内容 |
-| --- | --- | --- |
-| [PPT 扩写与压缩](media/clips/01-ppt-expansion-and-summary.mp4) | 12.40–30.64 秒 | 三句话、纸塔增长、摇柄与压辊联动、总结结果、文档传递 |
-| [AI 投递与筛选简历](media/clips/02-resume-ai-vs-ai.mp4) | 41.52–55.16 秒 | 双方动作配合、连续文件流、筛选与角色反应 |
-| [Token 计费与账单](media/clips/03-token-billing.mp4) | 63.36–79.10 秒 | 商贩、两次计费、账单增长与结尾 |
+### 1. PPT 扩写与压缩
+
+原片 12.40–30.64 秒：三句话、纸塔增长、摇柄与压辊联动、总结结果、文档传递。
+
+https://github.com/user-attachments/assets/c76cb745-8715-4b56-8332-ca3879e53e75
+
+[下载 MP4](media/clips/01-ppt-expansion-and-summary.mp4?raw=true)
+
+### 2. AI 投递与筛选简历
+
+原片 41.52–55.16 秒：双方动作配合、连续文件流、筛选与角色反应。
+
+https://github.com/user-attachments/assets/a02560c1-7ba9-4b18-a774-b522d4ca72f1
+
+[下载 MP4](media/clips/02-resume-ai-vs-ai.mp4?raw=true)
+
+### 3. Token 计费与账单
+
+原片 63.36–79.10 秒：商贩、两次计费、账单增长与结尾。
+
+https://github.com/user-attachments/assets/e753871d-46a7-467e-88eb-eaff5fcc361a
+
+[下载 MP4](media/clips/03-token-billing.mp4?raw=true)
 
 ## 制作方式
 
