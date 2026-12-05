@@ -1,5 +1,7 @@
 # Comic Video Agent
 
+[![三系统安装与渲染检查](https://github.com/Ricky-fino/comic-video-agent/actions/workflows/smoke.yml/badge.svg)](https://github.com/Ricky-fino/comic-video-agent/actions/workflows/smoke.yml)
+
 AI 漫画视频制作项目，基于 [Cinecode](https://github.com/sarpstar/cinecode) 扩展中文制作流程与复古职场漫画模板。
 
 **现已提供：完整 Cinecode 副本、中文漫画制作 Skill、可运行案例、素材与原声，以及安装和制作教程。**
@@ -22,6 +24,8 @@ python3 scripts/render.py final --start 17.8 --duration 4
 ```
 
 输出：`examples/ai-value/out/final.mp4`。去掉时间参数即可渲染完整 79.1 秒案例。内置案例不需要 API key；新图片和新配音使用自己的工具。完整工程已包含在仓库中，Download ZIP 或 clone 后均可使用。
+
+Windows、macOS、Linux 全新环境的依赖安装及短片渲染均已通过自动验证，详见[验证记录](docs/validation.md)。
 
 本案例可直接复现；新视频仍需让 AI 按新脚本修改分镜与时间轴。默认复现版使用随包提供的 Noto Sans SC，下面展示的是原成片，字形略有不同。
 

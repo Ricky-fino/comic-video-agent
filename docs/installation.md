@@ -88,4 +88,4 @@ python3 scripts/setup.py
 | 修改字幕后又变回去 | 修改 assets/config.js 或 scripts/build.py，不直接改生成的 full-config.js |
 | 文件仍显示旧视频 | 检查实际 output 路径，播放器重新载入，留意有字幕和 clean 版的区别 |
 
-已执行的验证与仍未执行的平台测试见 [validation.md](validation.md)。
+Windows、macOS、Linux 全新环境已通过安装与短片渲染验证，完整记录见 [validation.md](validation.md)。
